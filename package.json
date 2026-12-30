@@ -1,0 +1,16 @@
+{
+  "name": "activepieces-local-tools-bridge",
+  "version": "0.1.0",
+  "description": "Offline allowlist demo with two fictional in-memory actions.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node demo.mjs",
+    "check": "node --check bridge.mjs && node --check activepieces-catalog-contract.mjs && node --check demo.mjs && node --check tests/bridge.test.mjs",
+    "test": "node --test tests/bridge.test.mjs"
+  }
+}
